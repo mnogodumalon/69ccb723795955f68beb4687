@@ -1,0 +1,3 @@
+- Kunden (kunden): vorname[string/text], nachname[string/text], firma[string/text], email[string/email], telefon[string/tel], strasse[string/text], hausnummer[string/text], plz[string/text], ort[string/text], land[string/text], notizen[string/textarea]
+- Rechnungen (rechnungen): rechnungsdatum[date/date], faelligkeitsdatum[date/date], status[lookup/select], kunde[applookup/select], rechnungsnummer[string/text]
+  → kunde links to app_id 69ccb70e3af10b48365d0888
